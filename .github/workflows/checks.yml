@@ -1,0 +1,15 @@
+name: checks
+on: pull_request
+jobs:
+  alpha:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo alpha
+  beta:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo beta
+  gamma:
+    runs-on: ubuntu-latest
+    steps:
+      - run: exit 1
